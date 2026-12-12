@@ -1,17 +1,5 @@
 [
   {
-    "id": "51c291a7-8deb-47f0-97ad-4cf5bbff1c6b",
-    "venueName": "FORGE TEST NIGHT 12 Dec - delete me",
-    "startAt": "2026-12-12T13:03:17.970Z",
-    "anglerName": "FORGE TESTER 12 Dec",
-    "lakeToldMe": "Labelled forge test. Delete this night.",
-    "worked": "A single test bait, left alone.",
-    "nights": 1,
-    "captureCount": 1,
-    "publishedAt": "2026-12-12T13:03:20.734Z",
-    "chronicleUrl": "https://brush-gold-ivory-kind.vercel.app/chronicle/51c291a7-8deb-47f0-97ad-4cf5bbff1c6b"
-  },
-  {
     "id": "63b22e27-a6e5-4971-8796-2f9d0fbcaa38",
     "venueName": "Jennetts",
     "startAt": "2026-09-19T20:42:18.697Z",
